@@ -1,8 +1,14 @@
 # Touchless Driving
 
-Control Trackmania 2020 with hand gestures and a webcam. This Python project uses OpenCV to capture video, MediaPipe to track two hands, and Windows keyboard input to accelerate, brake, steer, respawn, and restart a race.
+Control Trackmania 2020 with hand gestures and a webcam. This Python project uses OpenCV to capture video, MediaPipe to track two hands, and Windows keyboard input to accelerate, brake, steer, respawn, and restart a race. 
 
 The controller treats your hands like a virtual steering wheel: their relative positions determine steering direction and strength, while hand geometry selects acceleration or braking.
+
+## Team
+
+- Jim Marigmen
+- Mackenzie Sinson
+- Justin Chalichemala
 
 ## Features
 
